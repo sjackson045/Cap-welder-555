@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "555_variable_latch")(type "KiCad")(uri "${KIPRJMOD}/555_variable_latch.kicad_sym")(options "")(descr "Local project symbols"))
+)
